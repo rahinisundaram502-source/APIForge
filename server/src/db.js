@@ -8,7 +8,7 @@ const DEFAULT_MONGODB_URI = 'mongodb://127.0.0.1:27017/apiforge';
 async function connectDB() {
   const uri = process.env.MONGODB_URI || DEFAULT_MONGODB_URI;
   await mongoose.connect(uri);
-  console.log(`Connected to MongoDB at ${uri}`);
+ console.log('Connected to MongoDB');
 }
 
 /**
