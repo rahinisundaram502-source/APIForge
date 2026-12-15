@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/api/(.*)",
-      "destination": "https://YOUR-RENDER-URL/api/$1"
+      "destination": "apiforge-37v8.onrender.com"
     },
     {
       "source": "/(.*)",
